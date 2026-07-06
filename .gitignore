@@ -1,0 +1,10 @@
+.env
+zilliz-cloud-ZhangShang-username-password.txt
+__pycache__/
+scripts/__pycache__/
+*.pyc
+**/*.pyc
+plan/gaokao-zilliz-output-design.md
+plan/zilliz-cloud.md
+scripts/*special_tasks.py
+scripts/create_raw_document_collection.py

@@ -1,0 +1,4 @@
+interface:
+  display_name: "掌上高考 Zilliz 流水线"
+  short_description: "同步北邮掌上高考数据到 Zilliz"
+  default_prompt: "使用 $gaokao-zilliz-pipeline 维护 URL 链接库，并同步北邮掌上高考数据到 Zilliz。"
